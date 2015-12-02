@@ -1,4 +1,4 @@
-_JDeps Mvn_ runs _jdeps_ and parses the output into a list of [dependencies](#Dependencies), which are then compared to a set of [rules](#Rules) to determine their [severity](#Severity).
+_JDeps Mvn_ runs _jdeps_ and parses the output into a list of [dependencies](#dependencies), which are then compared to a set of [rules](#rules) to determine their [severity](#severity).
 Depending on the outcome this will result in log messages or build failures.
 
 The rules are configurable and a first set of them can automatically be created from a _JDeps Mvn_ run.
