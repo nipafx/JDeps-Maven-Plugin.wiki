@@ -45,8 +45,8 @@ But we're all too good in ignoring log messages so let's see what's next.
 Let's configure _JDeps Mvn_ for a self-paced migration away from the known dependencies.
 For that we'll want to be informed about the progress of eradicating them while preventing accidental relapses.
 
-The first step is the creation of [[rules|Concepts#rules]].
-They tell _JDeps Mvn_ how to react to specific dependencies and we will use them to get warnings for the currently existing ones.
+The first step is the creation of [[rules|Concepts#rules]], which tell _JDeps Mvn_ how to react to specific dependencies.
+We will use rules to get warnings for the _currently existing_ dependencies.
 The next step is to raise the bar and let the build fail for every _other_ internal dependency that might crop up.
 
 ### To Rule Them All
