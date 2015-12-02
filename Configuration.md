@@ -9,7 +9,7 @@ While rules are generally [configured manually](#configure-rules) it is possible
 Defines which severity is assignd to those dependencies to which no rules apply.
 
 * Name: `defaultSeverity`
-* Values: see [[Concepts: Severity|Concepts#severity]]
+* Values: see [[severity|Concepts#severity]]
 * Default Value: `WARN`
 
 ### Package Inclusion
@@ -64,7 +64,7 @@ Alternatively, rules can be configured in a more succinct format which is based 
 </arrowDependencyRules>
 ```
 
-Those who don't like `>` in their XML can use `on` instead:
+Those who don't like `->` in their XML can use `on` instead:
 
 ```xml
 <arrowDependencyRules>
@@ -96,9 +96,9 @@ This flag enables the creation of an rule file.
 
 * Name: `outputRuleFormat`
 * Values:
-	* `XML`: creates [[XML rules|#xml]]
-	* `ARROW`: creates [[arrow rules|#arrow]]
-	* `ON`: creates [[arrow rules|#arrow]] but with `on` instead of `->`
+	* `XML`: creates [XML rules](#xml)
+	* `ARROW`: creates [arrow rules](#arrow)
+	* `ON`: creates [arrow rules](#arrow) but with `on` instead of `->`
 * Default Value: `XML`
 
 ### File
