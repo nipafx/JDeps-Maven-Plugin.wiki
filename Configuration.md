@@ -1,6 +1,4 @@
-[[Rules|Concepts#rules]] are used by _JDeps Mvn_ to determine the [[severity|Concepts#severity]] of [[dependencies|Concepts#dependencies]] that were identified by _jdeps_.
-
-While rules are generally [configured manually](#configure-rules) it is possible to have _JDeps Mvn_ [write rules](#output-rules) for each of the dependencies it encounters.
+[[Rules|Concepts#rules]] are used by _JDeps Mvn_ to determine the [[severity|Concepts#severity]] of [[dependencies|Concepts#dependencies]] that were identified by _jdeps_. While rules are generally [configured manually](#configure-rules) it is possible to have _JDeps Mvn_ [write rules](#output-rules) for each of the dependencies it encounters.
 
 ## Configure Rules
 
